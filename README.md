@@ -4,7 +4,7 @@
 
 - **기본 배포 주소 (GitHub Pages):** https://kmjj5664.github.io/
 - **저장소(루트 GitHub Pages):** https://github.com/kmjj5664/kmjj5664.github.io
-- **기술 구성:** 외부 스크립트·폰트·이미지 의존성이 없는 자체 완결형 정적 HTML/CSS/JS (다크·라이트 모드 자동 지원)
+- **기술 구성:** Google AdSense 스크립트 외 외부 스크립트·폰트·이미지 의존성이 없는 자체 완결형 정적 HTML/CSS/JS (다크·라이트 모드 자동 지원)
 
 ## 파일 구성
 
@@ -17,7 +17,7 @@
 | `404.html` | GitHub Pages 404 페이지 |
 | `robots.txt` | 크롤링 허용 + Sitemap 주소 |
 | `sitemap.xml` | 4개 페이지 사이트맵 (`lastmod` 2026-12-20) |
-| `ads.txt` | Google AdSense `ads.txt` 자리 (승인 후 게시자 ID 입력) |
+| `ads.txt` | Google AdSense `ads.txt` (`google.com, pub-1690769489282443, DIRECT, f08c47fec0942fa0` 적용) |
 | `.nojekyll` | GitHub Pages에서 Jekyll 처리 없이 정적 파일 그대로 배포 |
 | `google38bbed6f5d682d6c.html` | Google Search Console 소유권 확인 파일 (루트 도메인 속성 확인용) |
 
@@ -65,13 +65,13 @@
 ### 5) Google AdSense 신청 (승인 전)
 - [ ] 사이트가 HTTPS로 정상 배포되고, `about.html`·`privacy.html`·`terms.html`이 모두 열리는지 확인
 - [x] 문의 이메일이 실제 주소(`gimm96573@gmail.com`)로 교체되었는지 확인 (AdSense 심사 시 필수 요소)
-- [ ] `ads.txt`는 승인 전까지 주석 상태 그대로 둡니다. (승인 후 게시자 ID 입력)
+- [x] `ads.txt`에 게시자 ID `pub-1690769489282443` 적용 완료 (`google.com, pub-1690769489282443, DIRECT, f08c47fec0942fa0`)
 - [ ] AdSense > **사이트**에 도메인 추가 → 소유권 확인(ads.txt 또는 메타 태그/스크립트) → **검토 요청**
 
 ### 6) AdSense 승인 후
-- [ ] AdSense에서 받은 스크립트(`adsbygoogle.js`, `data-ad-client="ca-pub-..."`)를 `index.html` `</head>` 직전에 삽입 (상세 안내는 `index.html` 상단 주석 참고)
+- [x] AdSense 스크립트(`adsbygoogle.js`, `client=ca-pub-1690769489282443`)를 `index.html`·`about.html`·`privacy.html`·`terms.html`의 `</head>` 직전에 삽입 완료
 - [ ] `index.html`의 `광고 영역` 주석 3곳(상단·중간·하단)에 `<ins class="adsbygoogle" ...>` 광고 코드 삽입
-- [ ] `ads.txt`의 `# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0` 줄에서 `#`을 지우고 `pub-0000000000000000`을 실제 게시자 ID로 교체
+- [x] `ads.txt`에 `google.com, pub-1690769489282443, DIRECT, f08c47fec0942fa0` 적용 완료
 - [ ] 사이트 상단의 `광고 자리 보기` 버튼은 미리보기용이며, 실제 광고 코드 삽입 후에도 그대로 두거나 제거해도 됩니다.
 - [ ] `privacy.html`의 "현재 상태: 아직 AdSense 광고 코드를 삽입하지 않았습니다" 안내 문구를 광고 게재 시작에 맞게 수정
 
